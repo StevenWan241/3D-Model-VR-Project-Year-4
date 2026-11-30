@@ -3,7 +3,8 @@ using UnityEngine;
 public class SwordHolder : MonoBehaviour
 {
     [SerializeField] Transform sword;
-    [SerializeField] Transform waistBone;   // leave empty to use the Hips bone
+    // Leave empty to use the Hips bone
+    [SerializeField] Transform waistBone;   
 
     Transform handParent;
     Vector3 handLocalPos;

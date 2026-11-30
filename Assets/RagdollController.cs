@@ -54,7 +54,9 @@ public class RagdollController : MonoBehaviour
     {
         var kb = Keyboard.current;
         if (kb == null) return;
+        // R key to enable ragdoll
         if (kb.rKey.wasPressedThisFrame && !isRagdoll) EnableRagdoll();
+        // T key to reset character
         if (kb.tKey.wasPressedThisFrame && isRagdoll) ResetCharacter();
     }
 
